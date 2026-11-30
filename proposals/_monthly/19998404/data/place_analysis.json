@@ -1,0 +1,207 @@
+{
+ "collected": "2026-11-30",
+ "place_id": "19998404",
+ "note": "애드로그(종합분석 키워드 순위·히든 키워드·최근 방문자 리뷰 표본) + 네이버 리뷰 화면(이런 점이 좋았어요·메뉴·특징 언급 수)",
+ "places": {
+  "19998404": {
+   "name": "CNP차앤박피부과의원 천안시청점",
+   "category": "피부과",
+   "rep_keywords": "울쎄라, 보톡스, 여드름흉터치료, 필러, 천안시청피부과",
+   "visit_reviews": "992",
+   "blog_reviews": "102",
+   "keyword_ranks": [
+    {
+     "keyword": "천안 탈모",
+     "rank": 3,
+     "change": 0
+    },
+    {
+     "keyword": "천안탈모",
+     "rank": 3,
+     "change": 0
+    },
+    {
+     "keyword": "천안흉터",
+     "rank": 8,
+     "change": 0
+    },
+    {
+     "keyword": "천안 울쎄라",
+     "rank": 10,
+     "change": 0
+    },
+    {
+     "keyword": "천안필러",
+     "rank": 11,
+     "change": 0
+    },
+    {
+     "keyword": "불당동 피부과",
+     "rank": 12,
+     "change": -1
+    },
+    {
+     "keyword": "불당동피부과",
+     "rank": 12,
+     "change": -1
+    },
+    {
+     "keyword": "불당피부과",
+     "rank": 12,
+     "change": -1
+    },
+    {
+     "keyword": "천안시청피부과",
+     "rank": 12,
+     "change": 0
+    },
+    {
+     "keyword": "천안여드름",
+     "rank": 15,
+     "change": 67
+    },
+    {
+     "keyword": "천안여드름흉터",
+     "rank": 15,
+     "change": -2
+    },
+    {
+     "keyword": "천안 피부과",
+     "rank": 16,
+     "change": 1
+    },
+    {
+     "keyword": "천안두드러기",
+     "rank": 16,
+     "change": 0
+    },
+    {
+     "keyword": "천안지루성피부염",
+     "rank": 16,
+     "change": 0
+    },
+    {
+     "keyword": "천안편평사마귀",
+     "rank": 16,
+     "change": 0
+    },
+    {
+     "keyword": "천안피부과",
+     "rank": 16,
+     "change": 1
+    },
+    {
+     "keyword": "천안 내성발톱",
+     "rank": 21,
+     "change": 2
+    },
+    {
+     "keyword": "천안내성발톱",
+     "rank": 21,
+     "change": null
+    },
+    {
+     "keyword": "천안레이저제모",
+     "rank": 21,
+     "change": -1
+    },
+    {
+     "keyword": "천안 보톡스",
+     "rank": 22,
+     "change": -1
+    },
+    {
+     "keyword": "천안울쎄라",
+     "rank": 22,
+     "change": -1
+    },
+    {
+     "keyword": "천안기미",
+     "rank": 23,
+     "change": -1
+    },
+    {
+     "keyword": "천안아토피",
+     "rank": 23,
+     "change": 0
+    },
+    {
+     "keyword": "천안 알레르기 검사",
+     "rank": 24,
+     "change": 0
+    },
+    {
+     "keyword": "천안다이어트병원",
+     "rank": 26,
+     "change": 0
+    },
+    {
+     "keyword": "아산 피부과",
+     "rank": 35,
+     "change": -1
+    },
+    {
+     "keyword": "아산피부과",
+     "rank": 35,
+     "change": -1
+    },
+    {
+     "keyword": "천안비만클리닉",
+     "rank": 40,
+     "change": -3
+    },
+    {
+     "keyword": "천안 동남구 피부과",
+     "rank": 42,
+     "change": -1
+    },
+    {
+     "keyword": "천안 주말 병원",
+     "rank": 87,
+     "change": -4
+    }
+   ],
+   "hidden_keywords": [
+    "천안탈모",
+    "천안여드름흉터",
+    "천안 보톡스",
+    "천안흉터",
+    "천안울쎄라",
+    "천안필러",
+    "불당피부과",
+    "불당동 피부과",
+    "천안시청피부과",
+    "천안편평사마귀",
+    "천안피부과",
+    "천안지루성피부염",
+    "천안두드러기",
+    "천안 내성발톱",
+    "천안기미",
+    "천안레이저제모",
+    "천안아토피",
+    "아산피부과",
+    "천안 알레르기 검사",
+    "천안다이어트병원",
+    "천안 동남구 피부과",
+    "천안비만클리닉",
+    "천안 주말 병원",
+    "천안여드름",
+    "천안 교통사고병원"
+   ],
+   "recent_reviews": {
+    "sample": 20,
+    "last30": 20,
+    "last90": 20,
+    "latest": "2026-11-29",
+    "types": {
+     "영수증": 15,
+     "예약": 5
+    }
+   },
+   "liked": [],
+   "liked_joined": "",
+   "menu_mentions": [],
+   "features": []
+  }
+ }
+}
